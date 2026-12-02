@@ -754,35 +754,6 @@
       <organization>ЖК "Легенда Марусино"</organization>
     </sales-agent>
   </offer>
-  <offer internal-id="0db1e376-7af9-47c1-88e3-5cf206548346">
-    <type>продажа</type>
-    <category>квартира</category>
-    <url>https://legendamarusino.ru/flats/1-komnatnaya-kvartira-38.7m-k155</url>
-    <image>https://legendamarusino.ru/media/catalog/flat/plan2d/a6e9d19ffbad43f888987c5350f66f00.png</image>
-    <price>
-      <value>11391450</value>
-      <currency>RUR</currency>
-    </price>
-    <area>
-      <value>38.7</value>
-      <unit>кв. м</unit>
-    </area>
-    <living-space>
-      <value>15</value>
-      <unit>кв. м</unit>
-    </living-space>
-    <kitchen-space>
-      <value>13.7</value>
-      <unit>кв. м</unit>
-    </kitchen-space>
-    <rooms>1</rooms>
-    <floor>5</floor>
-    <ceiling-height>2.82</ceiling-height>
-    <description>ЖК "Легенда Марусино". 1-комнатная квартира 38.7 м², этаж 5, секция 4, корпус 1.1. Срок сдачи: 4 кв. 2026.</description>
-    <sales-agent>
-      <organization>ЖК "Легенда Марусино"</organization>
-    </sales-agent>
-  </offer>
   <offer internal-id="4a48ecc2-7dfe-484c-9e1c-813103634252">
     <type>продажа</type>
     <category>квартира</category>
@@ -866,6 +837,35 @@
     <floor>2</floor>
     <ceiling-height>2.82</ceiling-height>
     <description>ЖК "Легенда Марусино". 1-комнатная квартира 38.6 м², этаж 2, секция 4, корпус 1.1. Срок сдачи: 4 кв. 2026.</description>
+    <sales-agent>
+      <organization>ЖК "Легенда Марусино"</organization>
+    </sales-agent>
+  </offer>
+  <offer internal-id="0db1e376-7af9-47c1-88e3-5cf206548346">
+    <type>продажа</type>
+    <category>квартира</category>
+    <url>https://legendamarusino.ru/flats/1-komnatnaya-kvartira-38.7m-k155</url>
+    <image>https://legendamarusino.ru/media/catalog/flat/plan2d/a6e9d19ffbad43f888987c5350f66f00.png</image>
+    <price>
+      <value>11991000</value>
+      <currency>RUR</currency>
+    </price>
+    <area>
+      <value>38.7</value>
+      <unit>кв. м</unit>
+    </area>
+    <living-space>
+      <value>15</value>
+      <unit>кв. м</unit>
+    </living-space>
+    <kitchen-space>
+      <value>13.7</value>
+      <unit>кв. м</unit>
+    </kitchen-space>
+    <rooms>1</rooms>
+    <floor>5</floor>
+    <ceiling-height>2.82</ceiling-height>
+    <description>ЖК "Легенда Марусино". 1-комнатная квартира 38.7 м², этаж 5, секция 4, корпус 1.1. Срок сдачи: 4 кв. 2026.</description>
     <sales-agent>
       <organization>ЖК "Легенда Марусино"</organization>
     </sales-agent>
@@ -1185,35 +1185,6 @@
     <floor>2</floor>
     <ceiling-height>2.82</ceiling-height>
     <description>ЖК "Легенда Марусино". 1-комнатная квартира 39.8 м², этаж 2, секция 6, корпус 1.2. Срок сдачи: 4 кв. 2026.</description>
-    <sales-agent>
-      <organization>ЖК "Легенда Марусино"</organization>
-    </sales-agent>
-  </offer>
-  <offer internal-id="92a63c83-4791-44d6-9479-b0ac4ab1b576">
-    <type>продажа</type>
-    <category>квартира</category>
-    <url>https://legendamarusino.ru/flats/1-komnatnaya-kvartira-42.5m-k253</url>
-    <image>https://legendamarusino.ru/media/catalog/flat/plan2d/085e303ef18d49b89eeeebaa4aefa0d6.png</image>
-    <price>
-      <value>12388950</value>
-      <currency>RUR</currency>
-    </price>
-    <area>
-      <value>42.5</value>
-      <unit>кв. м</unit>
-    </area>
-    <living-space>
-      <value>15.8</value>
-      <unit>кв. м</unit>
-    </living-space>
-    <kitchen-space>
-      <value>12.8</value>
-      <unit>кв. м</unit>
-    </kitchen-space>
-    <rooms>1</rooms>
-    <floor>3</floor>
-    <ceiling-height>2.82</ceiling-height>
-    <description>ЖК "Легенда Марусино". 1-комнатная квартира 42.5 м², этаж 3, секция 6, корпус 1.2. Срок сдачи: 4 кв. 2026.</description>
     <sales-agent>
       <organization>ЖК "Легенда Марусино"</organization>
     </sales-agent>
@@ -2146,6 +2117,35 @@
       <organization>ЖК "Легенда Марусино"</organization>
     </sales-agent>
   </offer>
+  <offer internal-id="92a63c83-4791-44d6-9479-b0ac4ab1b576">
+    <type>продажа</type>
+    <category>квартира</category>
+    <url>https://legendamarusino.ru/flats/1-komnatnaya-kvartira-42.5m-k253</url>
+    <image>https://legendamarusino.ru/media/catalog/flat/plan2d/085e303ef18d49b89eeeebaa4aefa0d6.png</image>
+    <price>
+      <value>13041000</value>
+      <currency>RUR</currency>
+    </price>
+    <area>
+      <value>42.5</value>
+      <unit>кв. м</unit>
+    </area>
+    <living-space>
+      <value>15.8</value>
+      <unit>кв. м</unit>
+    </living-space>
+    <kitchen-space>
+      <value>12.8</value>
+      <unit>кв. м</unit>
+    </kitchen-space>
+    <rooms>1</rooms>
+    <floor>3</floor>
+    <ceiling-height>2.82</ceiling-height>
+    <description>ЖК "Легенда Марусино". 1-комнатная квартира 42.5 м², этаж 3, секция 6, корпус 1.2. Срок сдачи: 4 кв. 2026.</description>
+    <sales-agent>
+      <organization>ЖК "Легенда Марусино"</organization>
+    </sales-agent>
+  </offer>
   <offer internal-id="0527045b-7a7f-4958-9b7d-f8270353e1b9">
     <type>продажа</type>
     <category>квартира</category>
@@ -2490,35 +2490,6 @@
     <floor>2</floor>
     <ceiling-height>2.82</ceiling-height>
     <description>ЖК "Легенда Марусино". 2-комнатная квартира 57 м², этаж 2, секция 3, корпус 1.1. Срок сдачи: 4 кв. 2026.</description>
-    <sales-agent>
-      <organization>ЖК "Легенда Марусино"</organization>
-    </sales-agent>
-  </offer>
-  <offer internal-id="92d700a9-9b92-4d66-b137-a33a0c81b8ab">
-    <type>продажа</type>
-    <category>квартира</category>
-    <url>https://legendamarusino.ru/flats/2-komnatnaya-kvartira-60.7m-k238</url>
-    <image>https://legendamarusino.ru/media/catalog/flat/plan2d/79007d1d3fee4fb7accd6f521b0ee6d6.png</image>
-    <price>
-      <value>17090500</value>
-      <currency>RUR</currency>
-    </price>
-    <area>
-      <value>60.7</value>
-      <unit>кв. м</unit>
-    </area>
-    <living-space>
-      <value>35.5</value>
-      <unit>кв. м</unit>
-    </living-space>
-    <kitchen-space>
-      <value>12.3</value>
-      <unit>кв. м</unit>
-    </kitchen-space>
-    <rooms>2</rooms>
-    <floor>1</floor>
-    <ceiling-height>4.02</ceiling-height>
-    <description>ЖК "Легенда Марусино". 2-комнатная квартира 60.7 м², этаж 1, секция 6, корпус 1.2. Срок сдачи: 4 кв. 2026.</description>
     <sales-agent>
       <organization>ЖК "Легенда Марусино"</organization>
     </sales-agent>
@@ -2871,6 +2842,35 @@
       <organization>ЖК "Легенда Марусино"</organization>
     </sales-agent>
   </offer>
+  <offer internal-id="92d700a9-9b92-4d66-b137-a33a0c81b8ab">
+    <type>продажа</type>
+    <category>квартира</category>
+    <url>https://legendamarusino.ru/flats/2-komnatnaya-kvartira-60.7m-k238</url>
+    <image>https://legendamarusino.ru/media/catalog/flat/plan2d/79007d1d3fee4fb7accd6f521b0ee6d6.png</image>
+    <price>
+      <value>17990000</value>
+      <currency>RUR</currency>
+    </price>
+    <area>
+      <value>60.7</value>
+      <unit>кв. м</unit>
+    </area>
+    <living-space>
+      <value>35.5</value>
+      <unit>кв. м</unit>
+    </living-space>
+    <kitchen-space>
+      <value>12.3</value>
+      <unit>кв. м</unit>
+    </kitchen-space>
+    <rooms>2</rooms>
+    <floor>1</floor>
+    <ceiling-height>4.02</ceiling-height>
+    <description>ЖК "Легенда Марусино". 2-комнатная квартира 60.7 м², этаж 1, секция 6, корпус 1.2. Срок сдачи: 4 кв. 2026.</description>
+    <sales-agent>
+      <organization>ЖК "Легенда Марусино"</organization>
+    </sales-agent>
+  </offer>
   <offer internal-id="bcbc116f-be74-4876-96a6-0a6f3f36d7d8">
     <type>продажа</type>
     <category>квартира</category>
@@ -3190,35 +3190,6 @@
       <organization>ЖК "Легенда Марусино"</organization>
     </sales-agent>
   </offer>
-  <offer internal-id="55841b05-6adf-42c2-a5dd-3581e2515da8">
-    <type>продажа</type>
-    <category>квартира</category>
-    <url>https://legendamarusino.ru/flats/3-komnatnaya-kvartira-75m-k319</url>
-    <image>https://legendamarusino.ru/media/catalog/flat/plan2d/7c891a2708fb4ca69a7e9c29e6824852.png</image>
-    <price>
-      <value>18983850</value>
-      <currency>RUR</currency>
-    </price>
-    <area>
-      <value>75</value>
-      <unit>кв. м</unit>
-    </area>
-    <living-space>
-      <value>46.6</value>
-      <unit>кв. м</unit>
-    </living-space>
-    <kitchen-space>
-      <value>3.6</value>
-      <unit>кв. м</unit>
-    </kitchen-space>
-    <rooms>3</rooms>
-    <floor>4</floor>
-    <ceiling-height>3.08</ceiling-height>
-    <description>ЖК "Легенда Марусино". 3-комнатная квартира 75 м², этаж 4, секция 8, корпус 1.2. Срок сдачи: 4 кв. 2026.</description>
-    <sales-agent>
-      <organization>ЖК "Легенда Марусино"</organization>
-    </sales-agent>
-  </offer>
   <offer internal-id="a4078c29-c3c9-447c-b240-4e3123fb4315">
     <type>продажа</type>
     <category>квартира</category>
@@ -3418,6 +3389,35 @@
     <floor>3</floor>
     <ceiling-height>2.82</ceiling-height>
     <description>ЖК "Легенда Марусино". 3-комнатная квартира 74.9 м², этаж 3, секция 8, корпус 1.2. Срок сдачи: 4 кв. 2026.</description>
+    <sales-agent>
+      <organization>ЖК "Легенда Марусино"</organization>
+    </sales-agent>
+  </offer>
+  <offer internal-id="55841b05-6adf-42c2-a5dd-3581e2515da8">
+    <type>продажа</type>
+    <category>квартира</category>
+    <url>https://legendamarusino.ru/flats/3-komnatnaya-kvartira-75m-k319</url>
+    <image>https://legendamarusino.ru/media/catalog/flat/plan2d/7c891a2708fb4ca69a7e9c29e6824852.png</image>
+    <price>
+      <value>19983000</value>
+      <currency>RUR</currency>
+    </price>
+    <area>
+      <value>75</value>
+      <unit>кв. м</unit>
+    </area>
+    <living-space>
+      <value>46.6</value>
+      <unit>кв. м</unit>
+    </living-space>
+    <kitchen-space>
+      <value>3.6</value>
+      <unit>кв. м</unit>
+    </kitchen-space>
+    <rooms>3</rooms>
+    <floor>4</floor>
+    <ceiling-height>3.08</ceiling-height>
+    <description>ЖК "Легенда Марусино". 3-комнатная квартира 75 м², этаж 4, секция 8, корпус 1.2. Срок сдачи: 4 кв. 2026.</description>
     <sales-agent>
       <organization>ЖК "Легенда Марусино"</organization>
     </sales-agent>
