@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed>
   <feed_version>2</feed_version>
-  <generated>2026-12-10T21:57:54.556Z</generated>
+  <generated>2026-12-11T22:53:13.005Z</generated>
   <object>
     <Category>newBuildingFlatSale</Category>
     <ExternalId>16c5f389-4cb8-4b31-abb8-8c76b85eb5a9</ExternalId>
@@ -20,7 +20,7 @@
     <CeilingHeight>3.57</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>no</FinishingType>
-    <MortgagePayment>35476.75</MortgagePayment>
+    <MortgagePayment>36011.46</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -47,9 +47,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>6661359</Price>
+      <Price>6761759</Price>
       <Currency>rur</Currency>
-      <OldPrice>6661359</OldPrice>
+      <OldPrice>6761759</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -71,7 +71,7 @@
     <CeilingHeight>4.02</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>no</FinishingType>
-    <MortgagePayment>37887.48</MortgagePayment>
+    <MortgagePayment>38539.35</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -98,9 +98,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>7114013</Price>
+      <Price>7236413</Price>
       <Currency>rur</Currency>
-      <OldPrice>7114013</OldPrice>
+      <OldPrice>7236413</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -122,7 +122,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>no</FinishingType>
-    <MortgagePayment>48214.46</MortgagePayment>
+    <MortgagePayment>49087.89</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -149,9 +149,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>9053079</Price>
+      <Price>9217079</Price>
       <Currency>rur</Currency>
-      <OldPrice>9053079</OldPrice>
+      <OldPrice>9217079</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -173,7 +173,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>no</FinishingType>
-    <MortgagePayment>49037.63</MortgagePayment>
+    <MortgagePayment>49925.97</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -200,9 +200,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>9207643</Price>
+      <Price>9374443</Price>
       <Currency>rur</Currency>
-      <OldPrice>9207643</OldPrice>
+      <OldPrice>9374443</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -224,7 +224,7 @@
     <CeilingHeight>3.57</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>no</FinishingType>
-    <MortgagePayment>50919.17</MortgagePayment>
+    <MortgagePayment>51841.59</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -251,9 +251,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>9560934</Price>
+      <Price>9734134</Price>
       <Currency>rur</Currency>
-      <OldPrice>9560934</OldPrice>
+      <OldPrice>9734134</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -275,7 +275,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>no</FinishingType>
-    <MortgagePayment>56666.88</MortgagePayment>
+    <MortgagePayment>57708.59</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -302,9 +302,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>10640162</Price>
+      <Price>10835762</Price>
       <Currency>rur</Currency>
-      <OldPrice>10640162</OldPrice>
+      <OldPrice>10835762</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -326,7 +326,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>no</FinishingType>
-    <MortgagePayment>69146.59</MortgagePayment>
+    <MortgagePayment>70509.98</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -353,9 +353,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12983439</Price>
+      <Price>13239439</Price>
       <Currency>rur</Currency>
-      <OldPrice>12983439</OldPrice>
+      <OldPrice>13239439</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -377,7 +377,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>no</FinishingType>
-    <MortgagePayment>69882.7</MortgagePayment>
+    <MortgagePayment>71275.92</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -404,9 +404,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>13121656</Price>
+      <Price>13383256</Price>
       <Currency>rur</Currency>
-      <OldPrice>13121656</OldPrice>
+      <OldPrice>13383256</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -428,7 +428,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>no</FinishingType>
-    <MortgagePayment>79250.26</MortgagePayment>
+    <MortgagePayment>80847.98</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -455,9 +455,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>14880573</Price>
+      <Price>15180573</Price>
       <Currency>rur</Currency>
-      <OldPrice>14880573</OldPrice>
+      <OldPrice>15180573</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -479,7 +479,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>44043.98</MortgagePayment>
+    <MortgagePayment>44514.77</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -506,9 +506,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>8270000</Price>
+      <Price>8358400</Price>
       <Currency>rur</Currency>
-      <OldPrice>8270000</OldPrice>
+      <OldPrice>8358400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -530,7 +530,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>44043.98</MortgagePayment>
+    <MortgagePayment>44514.77</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -557,9 +557,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>8270000</Price>
+      <Price>8358400</Price>
       <Currency>rur</Currency>
-      <OldPrice>8270000</OldPrice>
+      <OldPrice>8358400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -581,7 +581,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>46435.24</MortgagePayment>
+    <MortgagePayment>46931.6</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -608,9 +608,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>8719000</Price>
+      <Price>8812200</Price>
       <Currency>rur</Currency>
-      <OldPrice>8719000</OldPrice>
+      <OldPrice>8812200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -632,7 +632,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>46435.24</MortgagePayment>
+    <MortgagePayment>46931.6</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -659,9 +659,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>8719000</Price>
+      <Price>8812200</Price>
       <Currency>rur</Currency>
-      <OldPrice>8719000</OldPrice>
+      <OldPrice>8812200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -683,7 +683,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>46435.24</MortgagePayment>
+    <MortgagePayment>46931.6</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -710,9 +710,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>8719000</Price>
+      <Price>8812200</Price>
       <Currency>rur</Currency>
-      <OldPrice>8719000</OldPrice>
+      <OldPrice>8812200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -734,7 +734,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>46637.62</MortgagePayment>
+    <MortgagePayment>47136.11</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -761,9 +761,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>8757000</Price>
+      <Price>8850600</Price>
       <Currency>rur</Currency>
-      <OldPrice>8757000</OldPrice>
+      <OldPrice>8850600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -785,7 +785,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>46637.62</MortgagePayment>
+    <MortgagePayment>47136.11</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -812,9 +812,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>8757000</Price>
+      <Price>8850600</Price>
       <Currency>rur</Currency>
-      <OldPrice>8757000</OldPrice>
+      <OldPrice>8850600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -836,7 +836,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>46834.67</MortgagePayment>
+    <MortgagePayment>47335.29</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -863,9 +863,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>8794000</Price>
+      <Price>8888000</Price>
       <Currency>rur</Currency>
-      <OldPrice>8794000</OldPrice>
+      <OldPrice>8888000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -887,7 +887,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>46834.67</MortgagePayment>
+    <MortgagePayment>47335.29</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -914,9 +914,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>8794000</Price>
+      <Price>8888000</Price>
       <Currency>rur</Currency>
-      <OldPrice>8794000</OldPrice>
+      <OldPrice>8888000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -938,7 +938,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>47037.05</MortgagePayment>
+    <MortgagePayment>47539.8</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -965,9 +965,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>8832000</Price>
+      <Price>8926400</Price>
       <Currency>rur</Currency>
-      <OldPrice>8832000</OldPrice>
+      <OldPrice>8926400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -989,7 +989,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>47037.05</MortgagePayment>
+    <MortgagePayment>47539.8</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1016,9 +1016,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>8832000</Price>
+      <Price>8926400</Price>
       <Currency>rur</Currency>
-      <OldPrice>8832000</OldPrice>
+      <OldPrice>8926400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1040,7 +1040,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>47037.05</MortgagePayment>
+    <MortgagePayment>47539.8</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1067,9 +1067,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>8832000</Price>
+      <Price>8926400</Price>
       <Currency>rur</Currency>
-      <OldPrice>8832000</OldPrice>
+      <OldPrice>8926400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1091,7 +1091,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>47234.1</MortgagePayment>
+    <MortgagePayment>47738.99</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1118,9 +1118,60 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>8869000</Price>
+      <Price>8963800</Price>
       <Currency>rur</Currency>
-      <OldPrice>8869000</OldPrice>
+      <OldPrice>8963800</OldPrice>
+      <MortgageAllowed>true</MortgageAllowed>
+    </BargainTerms>
+  </object>
+  <object>
+    <Category>newBuildingFlatSale</Category>
+    <ExternalId>606050c2-b43a-4d12-ae6b-273979837faa</ExternalId>
+    <Description>ЖК "Легенда Марусино". 1-комнатная квартира 41.6 м², этаж 5, секция 2, корпус 1.1. Срок сдачи: 4 кв. 2026.</Description>
+    <Status>available</Status>
+    <Url>https://legendamarusino.ru/flats/1-komnatnaya-kvartira-41.6m-k54</Url>
+    <Coordinates>
+      <Lat>55.693906</Lat>
+      <Lng>37.977366</Lng>
+    </Coordinates>
+    <FlatRoomsCount>1</FlatRoomsCount>
+    <TotalArea>41.6</TotalArea>
+    <LivingArea>16</LivingArea>
+    <KitchenArea>15.4</KitchenArea>
+    <FloorNumber>5</FloorNumber>
+    <CeilingHeight>2.82</CeilingHeight>
+    <HasBalcony>true</HasBalcony>
+    <FinishingType>no</FinishingType>
+    <MortgagePayment>48657.1</MortgagePayment>
+    <JKSchema>
+      <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
+      <Name>ЖК "Легенда Марусино"</Name>
+      <House>
+        <Name>1.1</Name>
+        <Flat>
+          <FlatNumber>К54</FlatNumber>
+          <SectionNumber>2</SectionNumber>
+        </Flat>
+      </House>
+    </JKSchema>
+    <Building>
+      <Name>1.1</Name>
+      <Deadline>4 кв. 2026</Deadline>
+    </Building>
+    <LayoutPhoto>
+      <FullUrl>https://legendamarusino.ru/media/catalog/flat/plan2d/8f1a840dfc0646029b7d213baa836bf7.svg</FullUrl>
+      <PhotoType>realtyObjectLayoutPhoto</PhotoType>
+    </LayoutPhoto>
+    <Photos>
+      <PhotoSchema>
+        <FullUrl>https://legendamarusino.ru/media/catalog/flat/plan2d/8f1a840dfc0646029b7d213baa836bf7.svg</FullUrl>
+        <PhotoType>realtyObjectPhoto</PhotoType>
+      </PhotoSchema>
+    </Photos>
+    <BargainTerms>
+      <Price>9136192</Price>
+      <Currency>rur</Currency>
+      <OldPrice>9136192</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1142,7 +1193,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>48629.45</MortgagePayment>
+    <MortgagePayment>49149.24</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1169,9 +1220,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>9131000</Price>
+      <Price>9228600</Price>
       <Currency>rur</Currency>
-      <OldPrice>9131000</OldPrice>
+      <OldPrice>9228600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1193,7 +1244,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>49028.88</MortgagePayment>
+    <MortgagePayment>49552.94</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1220,9 +1271,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>9206000</Price>
+      <Price>9304400</Price>
       <Currency>rur</Currency>
-      <OldPrice>9206000</OldPrice>
+      <OldPrice>9304400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1244,7 +1295,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>49225.94</MortgagePayment>
+    <MortgagePayment>49752.12</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1271,9 +1322,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>9243000</Price>
+      <Price>9341800</Price>
       <Currency>rur</Currency>
-      <OldPrice>9243000</OldPrice>
+      <OldPrice>9341800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1295,7 +1346,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>52618.44</MortgagePayment>
+    <MortgagePayment>53272.44</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1322,9 +1373,60 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>9880000</Price>
+      <Price>10002800</Price>
       <Currency>rur</Currency>
-      <OldPrice>9880000</OldPrice>
+      <OldPrice>10002800</OldPrice>
+      <MortgageAllowed>true</MortgageAllowed>
+    </BargainTerms>
+  </object>
+  <object>
+    <Category>newBuildingFlatSale</Category>
+    <ExternalId>e6b2da62-3cd1-4c1b-b19c-092bfa8feb2d</ExternalId>
+    <Description>ЖК "Легенда Марусино". 2-комнатная квартира 46.9 м², этаж 3, секция 3, корпус 1.1. Срок сдачи: 4 кв. 2026.</Description>
+    <Status>available</Status>
+    <Url>https://legendamarusino.ru/flats/2-komnatnaya-kvartira-46.9m-k82</Url>
+    <Coordinates>
+      <Lat>55.693906</Lat>
+      <Lng>37.977366</Lng>
+    </Coordinates>
+    <FlatRoomsCount>2</FlatRoomsCount>
+    <TotalArea>46.9</TotalArea>
+    <LivingArea>29.9</LivingArea>
+    <KitchenArea>5.2</KitchenArea>
+    <FloorNumber>3</FloorNumber>
+    <CeilingHeight>2.82</CeilingHeight>
+    <HasBalcony>true</HasBalcony>
+    <FinishingType>no</FinishingType>
+    <MortgagePayment>55355.76</MortgagePayment>
+    <JKSchema>
+      <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
+      <Name>ЖК "Легенда Марусино"</Name>
+      <House>
+        <Name>1.1</Name>
+        <Flat>
+          <FlatNumber>К82</FlatNumber>
+          <SectionNumber>3</SectionNumber>
+        </Flat>
+      </House>
+    </JKSchema>
+    <Building>
+      <Name>1.1</Name>
+      <Deadline>4 кв. 2026</Deadline>
+    </Building>
+    <LayoutPhoto>
+      <FullUrl>https://legendamarusino.ru/media/catalog/flat/plan2d/dc5943a5d8024dcebff1288488eacb49.svg</FullUrl>
+      <PhotoType>realtyObjectLayoutPhoto</PhotoType>
+    </LayoutPhoto>
+    <Photos>
+      <PhotoSchema>
+        <FullUrl>https://legendamarusino.ru/media/catalog/flat/plan2d/dc5943a5d8024dcebff1288488eacb49.svg</FullUrl>
+        <PhotoType>realtyObjectPhoto</PhotoType>
+      </PhotoSchema>
+    </Photos>
+    <BargainTerms>
+      <Price>10393978</Price>
+      <Currency>rur</Currency>
+      <OldPrice>10393978</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1346,7 +1448,7 @@
     <CeilingHeight>3.57</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>61224.86</MortgagePayment>
+    <MortgagePayment>62015.2</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1373,9 +1475,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>11496000</Price>
+      <Price>11644400</Price>
       <Currency>rur</Currency>
-      <OldPrice>11496000</OldPrice>
+      <OldPrice>11644400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1397,7 +1499,7 @@
     <CeilingHeight>3.57</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>63365.81</MortgagePayment>
+    <MortgagePayment>64183.85</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1424,9 +1526,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>11898000</Price>
+      <Price>12051600</Price>
       <Currency>rur</Currency>
-      <OldPrice>11898000</OldPrice>
+      <OldPrice>12051600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1448,7 +1550,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>63696.01</MortgagePayment>
+    <MortgagePayment>64518.3</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1475,9 +1577,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>11960000</Price>
+      <Price>12114400</Price>
       <Currency>rur</Currency>
-      <OldPrice>11960000</OldPrice>
+      <OldPrice>12114400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1499,7 +1601,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>no</FinishingType>
-    <MortgagePayment>63861.1</MortgagePayment>
+    <MortgagePayment>64685.53</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1526,9 +1628,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>11991000</Price>
+      <Price>12145800</Price>
       <Currency>rur</Currency>
-      <OldPrice>11991000</OldPrice>
+      <OldPrice>12145800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1550,7 +1652,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>64026.2</MortgagePayment>
+    <MortgagePayment>64852.76</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1577,9 +1679,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12022000</Price>
+      <Price>12177200</Price>
       <Currency>rur</Currency>
-      <OldPrice>12022000</OldPrice>
+      <OldPrice>12177200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1601,7 +1703,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>64191.3</MortgagePayment>
+    <MortgagePayment>65019.99</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1628,9 +1730,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12053000</Price>
+      <Price>12208600</Price>
       <Currency>rur</Currency>
-      <OldPrice>12053000</OldPrice>
+      <OldPrice>12208600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1652,7 +1754,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>64356.4</MortgagePayment>
+    <MortgagePayment>65187.22</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1679,9 +1781,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12084000</Price>
+      <Price>12240000</Price>
       <Currency>rur</Currency>
-      <OldPrice>12084000</OldPrice>
+      <OldPrice>12240000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1703,7 +1805,7 @@
     <CeilingHeight>3.57</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>64356.4</MortgagePayment>
+    <MortgagePayment>65187.22</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1730,9 +1832,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12084000</Price>
+      <Price>12240000</Price>
       <Currency>rur</Currency>
-      <OldPrice>12084000</OldPrice>
+      <OldPrice>12240000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1754,7 +1856,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>65181.89</MortgagePayment>
+    <MortgagePayment>66023.36</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1781,9 +1883,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12239000</Price>
+      <Price>12397000</Price>
       <Currency>rur</Currency>
-      <OldPrice>12239000</OldPrice>
+      <OldPrice>12397000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1805,7 +1907,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>65512.09</MortgagePayment>
+    <MortgagePayment>66357.82</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1832,9 +1934,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12301000</Price>
+      <Price>12459800</Price>
       <Currency>rur</Currency>
-      <OldPrice>12301000</OldPrice>
+      <OldPrice>12459800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1856,7 +1958,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>65512.09</MortgagePayment>
+    <MortgagePayment>66357.82</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1883,9 +1985,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12301000</Price>
+      <Price>12459800</Price>
       <Currency>rur</Currency>
-      <OldPrice>12301000</OldPrice>
+      <OldPrice>12459800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1907,7 +2009,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>65512.09</MortgagePayment>
+    <MortgagePayment>66357.82</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1934,9 +2036,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12301000</Price>
+      <Price>12459800</Price>
       <Currency>rur</Currency>
-      <OldPrice>12301000</OldPrice>
+      <OldPrice>12459800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -1958,7 +2060,7 @@
     <CeilingHeight>3.57</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>65533.39</MortgagePayment>
+    <MortgagePayment>66387.64</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -1985,9 +2087,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12305000</Price>
+      <Price>12465400</Price>
       <Currency>rur</Currency>
-      <OldPrice>12305000</OldPrice>
+      <OldPrice>12465400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2009,7 +2111,7 @@
     <CeilingHeight>4.02</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>65533.39</MortgagePayment>
+    <MortgagePayment>66387.64</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2036,9 +2138,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12305000</Price>
+      <Price>12465400</Price>
       <Currency>rur</Currency>
-      <OldPrice>12305000</OldPrice>
+      <OldPrice>12465400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2060,7 +2162,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>65677.19</MortgagePayment>
+    <MortgagePayment>66525.05</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2087,9 +2189,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12332000</Price>
+      <Price>12491200</Price>
       <Currency>rur</Currency>
-      <OldPrice>12332000</OldPrice>
+      <OldPrice>12491200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2111,7 +2213,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>66023.36</MortgagePayment>
+    <MortgagePayment>66884</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2138,9 +2240,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
-      <OldPrice>12397000</OldPrice>
+      <OldPrice>12558600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2162,7 +2264,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>66023.36</MortgagePayment>
+    <MortgagePayment>66884</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2189,9 +2291,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
-      <OldPrice>12397000</OldPrice>
+      <OldPrice>12558600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2213,7 +2315,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>66023.36</MortgagePayment>
+    <MortgagePayment>66884</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2240,9 +2342,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
-      <OldPrice>12397000</OldPrice>
+      <OldPrice>12558600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2264,7 +2366,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>66023.36</MortgagePayment>
+    <MortgagePayment>66884</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2291,9 +2393,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
-      <OldPrice>12397000</OldPrice>
+      <OldPrice>12558600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2315,7 +2417,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>66023.36</MortgagePayment>
+    <MortgagePayment>66884</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2342,9 +2444,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
-      <OldPrice>12397000</OldPrice>
+      <OldPrice>12558600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2366,7 +2468,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>66023.36</MortgagePayment>
+    <MortgagePayment>66884</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2393,9 +2495,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
-      <OldPrice>12397000</OldPrice>
+      <OldPrice>12558600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2417,7 +2519,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>66023.36</MortgagePayment>
+    <MortgagePayment>66884</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2444,9 +2546,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
-      <OldPrice>12397000</OldPrice>
+      <OldPrice>12558600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2468,7 +2570,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>66023.36</MortgagePayment>
+    <MortgagePayment>66884</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2495,9 +2597,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
-      <OldPrice>12397000</OldPrice>
+      <OldPrice>12558600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2519,7 +2621,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>66023.36</MortgagePayment>
+    <MortgagePayment>66884</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2546,60 +2648,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
-      <OldPrice>12397000</OldPrice>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <Category>newBuildingFlatSale</Category>
-    <ExternalId>0efccc31-97a3-47aa-a585-e245eb131b76</ExternalId>
-    <Description>ЖК "Легенда Марусино". 1-комнатная квартира 40.7 м², этаж 2, секция 9, корпус 1.2. Срок сдачи: 4 кв. 2026.</Description>
-    <Status>available</Status>
-    <Url>https://legendamarusino.ru/flats/1-komnatnaya-kvartira-40.7m-k330</Url>
-    <Coordinates>
-      <Lat>55.693906</Lat>
-      <Lng>37.977366</Lng>
-    </Coordinates>
-    <FlatRoomsCount>1</FlatRoomsCount>
-    <TotalArea>40.7</TotalArea>
-    <LivingArea>16.4</LivingArea>
-    <KitchenArea>13.9</KitchenArea>
-    <FloorNumber>2</FloorNumber>
-    <CeilingHeight>2.82</CeilingHeight>
-    <HasBalcony>true</HasBalcony>
-    <FinishingType>fine</FinishingType>
-    <MortgagePayment>66513.33</MortgagePayment>
-    <JKSchema>
-      <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
-      <Name>ЖК "Легенда Марусино"</Name>
-      <House>
-        <Name>1.2</Name>
-        <Flat>
-          <FlatNumber>К330</FlatNumber>
-          <SectionNumber>9</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <Building>
-      <Name>1.2</Name>
-      <Deadline>4 кв. 2026</Deadline>
-    </Building>
-    <LayoutPhoto>
-      <FullUrl>https://legendamarusino.ru/media/catalog/flat/plan2d/ce524894cede43699bca22b5a68df31f.png</FullUrl>
-      <PhotoType>realtyObjectLayoutPhoto</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://legendamarusino.ru/media/catalog/flat/plan2d/ce524894cede43699bca22b5a68df31f.png</FullUrl>
-        <PhotoType>realtyObjectPhoto</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <BargainTerms>
-      <Price>12489000</Price>
-      <Currency>rur</Currency>
-      <OldPrice>12489000</OldPrice>
+      <OldPrice>12558600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2621,7 +2672,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>66513.33</MortgagePayment>
+    <MortgagePayment>67380.36</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2648,9 +2699,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12489000</Price>
+      <Price>12651800</Price>
       <Currency>rur</Currency>
-      <OldPrice>12489000</OldPrice>
+      <OldPrice>12651800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2672,7 +2723,7 @@
     <CeilingHeight>3.57</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>66513.33</MortgagePayment>
+    <MortgagePayment>67380.36</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2699,9 +2750,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12489000</Price>
+      <Price>12651800</Price>
       <Currency>rur</Currency>
-      <OldPrice>12489000</OldPrice>
+      <OldPrice>12651800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2723,7 +2774,7 @@
     <CeilingHeight>3.57</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>67493.27</MortgagePayment>
+    <MortgagePayment>68373.08</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2750,9 +2801,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12673000</Price>
+      <Price>12838200</Price>
       <Currency>rur</Currency>
-      <OldPrice>12673000</OldPrice>
+      <OldPrice>12838200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2774,7 +2825,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>67823.47</MortgagePayment>
+    <MortgagePayment>68707.54</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2801,9 +2852,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12735000</Price>
+      <Price>12901000</Price>
       <Currency>rur</Currency>
-      <OldPrice>12735000</OldPrice>
+      <OldPrice>12901000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2825,7 +2876,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>67823.47</MortgagePayment>
+    <MortgagePayment>68707.54</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2852,9 +2903,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12735000</Price>
+      <Price>12901000</Price>
       <Currency>rur</Currency>
-      <OldPrice>12735000</OldPrice>
+      <OldPrice>12901000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2876,7 +2927,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>67823.47</MortgagePayment>
+    <MortgagePayment>68707.54</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2903,9 +2954,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12735000</Price>
+      <Price>12901000</Price>
       <Currency>rur</Currency>
-      <OldPrice>12735000</OldPrice>
+      <OldPrice>12901000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2927,7 +2978,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>67983.24</MortgagePayment>
+    <MortgagePayment>68869.44</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -2954,9 +3005,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12765000</Price>
+      <Price>12931400</Price>
       <Currency>rur</Currency>
-      <OldPrice>12765000</OldPrice>
+      <OldPrice>12931400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -2978,7 +3029,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>67983.24</MortgagePayment>
+    <MortgagePayment>68869.44</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3005,9 +3056,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12765000</Price>
+      <Price>12931400</Price>
       <Currency>rur</Currency>
-      <OldPrice>12765000</OldPrice>
+      <OldPrice>12931400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3029,7 +3080,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>67983.24</MortgagePayment>
+    <MortgagePayment>68869.44</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3056,9 +3107,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12765000</Price>
+      <Price>12931400</Price>
       <Currency>rur</Currency>
-      <OldPrice>12765000</OldPrice>
+      <OldPrice>12931400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3080,7 +3131,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>67983.24</MortgagePayment>
+    <MortgagePayment>68869.44</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3107,9 +3158,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12765000</Price>
+      <Price>12931400</Price>
       <Currency>rur</Currency>
-      <OldPrice>12765000</OldPrice>
+      <OldPrice>12931400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3131,7 +3182,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>68148.34</MortgagePayment>
+    <MortgagePayment>69036.67</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3158,9 +3209,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12796000</Price>
+      <Price>12962800</Price>
       <Currency>rur</Currency>
-      <OldPrice>12796000</OldPrice>
+      <OldPrice>12962800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3182,7 +3233,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>68313.43</MortgagePayment>
+    <MortgagePayment>69203.9</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3209,9 +3260,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12827000</Price>
+      <Price>12994200</Price>
       <Currency>rur</Currency>
-      <OldPrice>12827000</OldPrice>
+      <OldPrice>12994200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3233,7 +3284,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>68313.43</MortgagePayment>
+    <MortgagePayment>69203.9</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3260,9 +3311,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12827000</Price>
+      <Price>12994200</Price>
       <Currency>rur</Currency>
-      <OldPrice>12827000</OldPrice>
+      <OldPrice>12994200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3284,7 +3335,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>68638.31</MortgagePayment>
+    <MortgagePayment>69533.03</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3311,9 +3362,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12888000</Price>
+      <Price>13056000</Price>
       <Currency>rur</Currency>
-      <OldPrice>12888000</OldPrice>
+      <OldPrice>13056000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3335,7 +3386,7 @@
     <CeilingHeight>3.57</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>68638.31</MortgagePayment>
+    <MortgagePayment>69533.03</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3362,9 +3413,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12888000</Price>
+      <Price>13056000</Price>
       <Currency>rur</Currency>
-      <OldPrice>12888000</OldPrice>
+      <OldPrice>13056000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3386,7 +3437,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>68638.31</MortgagePayment>
+    <MortgagePayment>69533.03</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3413,9 +3464,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12888000</Price>
+      <Price>13056000</Price>
       <Currency>rur</Currency>
-      <OldPrice>12888000</OldPrice>
+      <OldPrice>13056000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3437,7 +3488,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>68638.31</MortgagePayment>
+    <MortgagePayment>69533.03</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3464,9 +3515,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12888000</Price>
+      <Price>13056000</Price>
       <Currency>rur</Currency>
-      <OldPrice>12888000</OldPrice>
+      <OldPrice>13056000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3488,7 +3539,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>68638.31</MortgagePayment>
+    <MortgagePayment>69533.03</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3515,9 +3566,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12888000</Price>
+      <Price>13056000</Price>
       <Currency>rur</Currency>
-      <OldPrice>12888000</OldPrice>
+      <OldPrice>13056000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3539,7 +3590,7 @@
     <CeilingHeight>4.02</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>69128.27</MortgagePayment>
+    <MortgagePayment>70029.39</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3566,9 +3617,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12980000</Price>
+      <Price>13149200</Price>
       <Currency>rur</Currency>
-      <OldPrice>12980000</OldPrice>
+      <OldPrice>13149200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3590,7 +3641,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>69128.27</MortgagePayment>
+    <MortgagePayment>70029.39</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3617,9 +3668,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>12980000</Price>
+      <Price>13149200</Price>
       <Currency>rur</Currency>
-      <OldPrice>12980000</OldPrice>
+      <OldPrice>13149200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3641,7 +3692,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>69453.15</MortgagePayment>
+    <MortgagePayment>70358.52</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3668,9 +3719,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>13041000</Price>
+      <Price>13211000</Price>
       <Currency>rur</Currency>
-      <OldPrice>13041000</OldPrice>
+      <OldPrice>13211000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3692,7 +3743,7 @@
     <CeilingHeight>3.57</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>69453.15</MortgagePayment>
+    <MortgagePayment>70358.52</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3719,9 +3770,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>13041000</Price>
+      <Price>13211000</Price>
       <Currency>rur</Currency>
-      <OldPrice>13041000</OldPrice>
+      <OldPrice>13211000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3743,7 +3794,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>69453.15</MortgagePayment>
+    <MortgagePayment>70358.52</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3770,9 +3821,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>13041000</Price>
+      <Price>13211000</Price>
       <Currency>rur</Currency>
-      <OldPrice>13041000</OldPrice>
+      <OldPrice>13211000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3794,7 +3845,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>69618.24</MortgagePayment>
+    <MortgagePayment>70525.75</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3821,9 +3872,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>13072000</Price>
+      <Price>13242400</Price>
       <Currency>rur</Currency>
-      <OldPrice>13072000</OldPrice>
+      <OldPrice>13242400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3845,7 +3896,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>69618.24</MortgagePayment>
+    <MortgagePayment>70525.75</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3872,9 +3923,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>13072000</Price>
+      <Price>13242400</Price>
       <Currency>rur</Currency>
-      <OldPrice>13072000</OldPrice>
+      <OldPrice>13242400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3896,7 +3947,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>71578.12</MortgagePayment>
+    <MortgagePayment>72511.19</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3923,9 +3974,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>13440000</Price>
+      <Price>13615200</Price>
       <Currency>rur</Currency>
-      <OldPrice>13440000</OldPrice>
+      <OldPrice>13615200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3947,7 +3998,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>71578.12</MortgagePayment>
+    <MortgagePayment>72511.19</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -3974,9 +4025,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>13440000</Price>
+      <Price>13615200</Price>
       <Currency>rur</Currency>
-      <OldPrice>13440000</OldPrice>
+      <OldPrice>13615200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -3998,7 +4049,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>71578.12</MortgagePayment>
+    <MortgagePayment>72511.19</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4025,9 +4076,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>13440000</Price>
+      <Price>13615200</Price>
       <Currency>rur</Currency>
-      <OldPrice>13440000</OldPrice>
+      <OldPrice>13615200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4049,7 +4100,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>77963.7</MortgagePayment>
+    <MortgagePayment>79005.42</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4076,9 +4127,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>14639000</Price>
+      <Price>14834600</Price>
       <Currency>rur</Currency>
-      <OldPrice>14639000</OldPrice>
+      <OldPrice>14834600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4100,7 +4151,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>77963.7</MortgagePayment>
+    <MortgagePayment>79005.42</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4127,9 +4178,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>14639000</Price>
+      <Price>14834600</Price>
       <Currency>rur</Currency>
-      <OldPrice>14639000</OldPrice>
+      <OldPrice>14834600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4151,7 +4202,7 @@
     <CeilingHeight>4.02</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>85962.98</MortgagePayment>
+    <MortgagePayment>87083.52</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4178,9 +4229,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>16141000</Price>
+      <Price>16351400</Price>
       <Currency>rur</Currency>
-      <OldPrice>16141000</OldPrice>
+      <OldPrice>16351400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4202,7 +4253,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>88998.66</MortgagePayment>
+    <MortgagePayment>90193.76</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4229,9 +4280,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>16711000</Price>
+      <Price>16935400</Price>
       <Currency>rur</Currency>
-      <OldPrice>16711000</OldPrice>
+      <OldPrice>16935400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4253,7 +4304,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>90106.42</MortgagePayment>
+    <MortgagePayment>91316.43</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4280,9 +4331,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>16919000</Price>
+      <Price>17146200</Price>
       <Currency>rur</Currency>
-      <OldPrice>16919000</OldPrice>
+      <OldPrice>17146200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4304,7 +4355,7 @@
     <CeilingHeight>4.99</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>90324.77</MortgagePayment>
+    <MortgagePayment>91447.44</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4331,9 +4382,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>16960000</Price>
+      <Price>17170800</Price>
       <Currency>rur</Currency>
-      <OldPrice>16960000</OldPrice>
+      <OldPrice>17170800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4355,7 +4406,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>90425.96</MortgagePayment>
+    <MortgagePayment>91640.23</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4382,9 +4433,60 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>16979000</Price>
+      <Price>17207000</Price>
       <Currency>rur</Currency>
-      <OldPrice>16979000</OldPrice>
+      <OldPrice>17207000</OldPrice>
+      <MortgageAllowed>true</MortgageAllowed>
+    </BargainTerms>
+  </object>
+  <object>
+    <Category>newBuildingFlatSale</Category>
+    <ExternalId>c5228f83-d532-418c-bdf8-a9449253b264</ExternalId>
+    <Description>ЖК "Легенда Марусино". 2-комнатная квартира 57.1 м², этаж 1, секция 3, корпус 1.1. Срок сдачи: 4 кв. 2026.</Description>
+    <Status>available</Status>
+    <Url>https://legendamarusino.ru/flats/2-komnatnaya-kvartira-57.1m-k72</Url>
+    <Coordinates>
+      <Lat>55.693906</Lat>
+      <Lng>37.977366</Lng>
+    </Coordinates>
+    <FlatRoomsCount>2</FlatRoomsCount>
+    <TotalArea>57.1</TotalArea>
+    <LivingArea>29</LivingArea>
+    <KitchenArea>16</KitchenArea>
+    <FloorNumber>1</FloorNumber>
+    <CeilingHeight>3.57</CeilingHeight>
+    <HasBalcony>false</HasBalcony>
+    <FinishingType>fine</FinishingType>
+    <MortgagePayment>91802.14</MortgagePayment>
+    <JKSchema>
+      <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
+      <Name>ЖК "Легенда Марусино"</Name>
+      <House>
+        <Name>1.1</Name>
+        <Flat>
+          <FlatNumber>К72</FlatNumber>
+          <SectionNumber>3</SectionNumber>
+        </Flat>
+      </House>
+    </JKSchema>
+    <Building>
+      <Name>1.1</Name>
+      <Deadline>4 кв. 2026</Deadline>
+    </Building>
+    <LayoutPhoto>
+      <FullUrl>https://legendamarusino.ru/media/catalog/flat/plan2d/35c0034dfc7646ca848d877872c24d33.svg</FullUrl>
+      <PhotoType>realtyObjectLayoutPhoto</PhotoType>
+    </LayoutPhoto>
+    <Photos>
+      <PhotoSchema>
+        <FullUrl>https://legendamarusino.ru/media/catalog/flat/plan2d/35c0034dfc7646ca848d877872c24d33.svg</FullUrl>
+        <PhotoType>realtyObjectPhoto</PhotoType>
+      </PhotoSchema>
+    </Photos>
+    <BargainTerms>
+      <Price>17237400</Price>
+      <Currency>rur</Currency>
+      <OldPrice>17237400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4406,7 +4508,7 @@
     <CeilingHeight>3.57</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>92487.03</MortgagePayment>
+    <MortgagePayment>93728.99</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4433,9 +4535,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>17366000</Price>
+      <Price>17599200</Price>
       <Currency>rur</Currency>
-      <OldPrice>17366000</OldPrice>
+      <OldPrice>17599200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4457,7 +4559,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>92854.5</MortgagePayment>
+    <MortgagePayment>94217.9</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4484,9 +4586,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>17435000</Price>
+      <Price>17691000</Price>
       <Currency>rur</Currency>
-      <OldPrice>17435000</OldPrice>
+      <OldPrice>17691000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4508,7 +4610,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>93147.42</MortgagePayment>
+    <MortgagePayment>94515.07</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4535,9 +4637,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>17490000</Price>
+      <Price>17746800</Price>
       <Currency>rur</Currency>
-      <OldPrice>17490000</OldPrice>
+      <OldPrice>17746800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4559,7 +4661,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>93147.42</MortgagePayment>
+    <MortgagePayment>94515.07</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4586,9 +4688,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>17490000</Price>
+      <Price>17746800</Price>
       <Currency>rur</Currency>
-      <OldPrice>17490000</OldPrice>
+      <OldPrice>17746800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4610,7 +4712,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>93280.56</MortgagePayment>
+    <MortgagePayment>94533.18</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4637,9 +4739,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>17515000</Price>
+      <Price>17750200</Price>
       <Currency>rur</Currency>
-      <OldPrice>17515000</OldPrice>
+      <OldPrice>17750200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4661,7 +4763,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>93440.34</MortgagePayment>
+    <MortgagePayment>94695.08</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4688,9 +4790,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>17545000</Price>
+      <Price>17780600</Price>
       <Currency>rur</Currency>
-      <OldPrice>17545000</OldPrice>
+      <OldPrice>17780600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4712,7 +4814,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>93600.11</MortgagePayment>
+    <MortgagePayment>94856.99</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4739,9 +4841,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>17575000</Price>
+      <Price>17811000</Price>
       <Currency>rur</Currency>
-      <OldPrice>17575000</OldPrice>
+      <OldPrice>17811000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4763,7 +4865,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>93845.09</MortgagePayment>
+    <MortgagePayment>95238.31</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4790,9 +4892,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>17621000</Price>
+      <Price>17882600</Price>
       <Currency>rur</Currency>
-      <OldPrice>17621000</OldPrice>
+      <OldPrice>17882600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4814,7 +4916,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>93845.09</MortgagePayment>
+    <MortgagePayment>95238.31</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4841,9 +4943,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>17621000</Price>
+      <Price>17882600</Price>
       <Currency>rur</Currency>
-      <OldPrice>17621000</OldPrice>
+      <OldPrice>17882600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4865,7 +4967,7 @@
     <CeilingHeight>3.57</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>93871.72</MortgagePayment>
+    <MortgagePayment>95250.03</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4892,9 +4994,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>17626000</Price>
+      <Price>17884800</Price>
       <Currency>rur</Currency>
-      <OldPrice>17626000</OldPrice>
+      <OldPrice>17884800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4916,7 +5018,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>94132.69</MortgagePayment>
+    <MortgagePayment>95530.16</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4943,9 +5045,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>17675000</Price>
+      <Price>17937400</Price>
       <Currency>rur</Currency>
-      <OldPrice>17675000</OldPrice>
+      <OldPrice>17937400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -4967,7 +5069,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>94132.69</MortgagePayment>
+    <MortgagePayment>95530.16</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -4994,9 +5096,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>17675000</Price>
+      <Price>17937400</Price>
       <Currency>rur</Currency>
-      <OldPrice>17675000</OldPrice>
+      <OldPrice>17937400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5018,7 +5120,7 @@
     <CeilingHeight>4.02</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>95810.3</MortgagePayment>
+    <MortgagePayment>97103.39</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5045,9 +5147,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>17990000</Price>
+      <Price>18232800</Price>
       <Currency>rur</Currency>
-      <OldPrice>17990000</OldPrice>
+      <OldPrice>18232800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5069,7 +5171,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>96444.06</MortgagePayment>
+    <MortgagePayment>97745.68</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5096,9 +5198,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>18109000</Price>
+      <Price>18353400</Price>
       <Currency>rur</Currency>
-      <OldPrice>18109000</OldPrice>
+      <OldPrice>18353400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5120,7 +5222,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>96444.06</MortgagePayment>
+    <MortgagePayment>97745.68</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5147,9 +5249,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>18109000</Price>
+      <Price>18353400</Price>
       <Currency>rur</Currency>
-      <OldPrice>18109000</OldPrice>
+      <OldPrice>18353400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5171,7 +5273,7 @@
     <CeilingHeight>3.57</CeilingHeight>
     <HasBalcony>false</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>97232.27</MortgagePayment>
+    <MortgagePayment>98544.54</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5198,9 +5300,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>18257000</Price>
+      <Price>18503400</Price>
       <Currency>rur</Currency>
-      <OldPrice>18257000</OldPrice>
+      <OldPrice>18503400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5222,7 +5324,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>98020.49</MortgagePayment>
+    <MortgagePayment>99343.4</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5249,9 +5351,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>18405000</Price>
+      <Price>18653400</Price>
       <Currency>rur</Currency>
-      <OldPrice>18405000</OldPrice>
+      <OldPrice>18653400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5273,7 +5375,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>98020.49</MortgagePayment>
+    <MortgagePayment>99343.4</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5300,9 +5402,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>18405000</Price>
+      <Price>18653400</Price>
       <Currency>rur</Currency>
-      <OldPrice>18405000</OldPrice>
+      <OldPrice>18653400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5324,7 +5426,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>98020.49</MortgagePayment>
+    <MortgagePayment>99343.4</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5351,9 +5453,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>18405000</Price>
+      <Price>18653400</Price>
       <Currency>rur</Currency>
-      <OldPrice>18405000</OldPrice>
+      <OldPrice>18653400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5375,7 +5477,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>99442.46</MortgagePayment>
+    <MortgagePayment>100784.55</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5402,9 +5504,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>18672000</Price>
+      <Price>18924000</Price>
       <Currency>rur</Currency>
-      <OldPrice>18672000</OldPrice>
+      <OldPrice>18924000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5426,7 +5528,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>99442.46</MortgagePayment>
+    <MortgagePayment>100784.55</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5453,9 +5555,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>18672000</Price>
+      <Price>18924000</Price>
       <Currency>rur</Currency>
-      <OldPrice>18672000</OldPrice>
+      <OldPrice>18924000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5477,7 +5579,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>99442.46</MortgagePayment>
+    <MortgagePayment>100784.55</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5504,9 +5606,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>18672000</Price>
+      <Price>18924000</Price>
       <Currency>rur</Currency>
-      <OldPrice>18672000</OldPrice>
+      <OldPrice>18924000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5528,7 +5630,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>99596.91</MortgagePayment>
+    <MortgagePayment>100941.13</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5555,9 +5657,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>18701000</Price>
+      <Price>18953400</Price>
       <Currency>rur</Currency>
-      <OldPrice>18701000</OldPrice>
+      <OldPrice>18953400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5579,7 +5681,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>99596.91</MortgagePayment>
+    <MortgagePayment>100941.13</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5606,9 +5708,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>18701000</Price>
+      <Price>18953400</Price>
       <Currency>rur</Currency>
-      <OldPrice>18701000</OldPrice>
+      <OldPrice>18953400</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5630,7 +5732,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>103601.87</MortgagePayment>
+    <MortgagePayment>105139.95</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5657,9 +5759,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>19453000</Price>
+      <Price>19741800</Price>
       <Currency>rur</Currency>
-      <OldPrice>19453000</OldPrice>
+      <OldPrice>19741800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5681,7 +5783,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>103601.87</MortgagePayment>
+    <MortgagePayment>105139.95</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5708,9 +5810,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>19453000</Price>
+      <Price>19741800</Price>
       <Currency>rur</Currency>
-      <OldPrice>19453000</OldPrice>
+      <OldPrice>19741800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5732,7 +5834,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>103601.87</MortgagePayment>
+    <MortgagePayment>105139.95</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5759,9 +5861,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>19453000</Price>
+      <Price>19741800</Price>
       <Currency>rur</Currency>
-      <OldPrice>19453000</OldPrice>
+      <OldPrice>19741800</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5783,7 +5885,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>103745.67</MortgagePayment>
+    <MortgagePayment>105285.88</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5810,9 +5912,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>19480000</Price>
+      <Price>19769200</Price>
       <Currency>rur</Currency>
-      <OldPrice>19480000</OldPrice>
+      <OldPrice>19769200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5834,7 +5936,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>103745.67</MortgagePayment>
+    <MortgagePayment>105285.88</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5861,60 +5963,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>19480000</Price>
+      <Price>19769200</Price>
       <Currency>rur</Currency>
-      <OldPrice>19480000</OldPrice>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <Category>newBuildingFlatSale</Category>
-    <ExternalId>f9287e36-e51f-45dc-bcfc-1ef64ae85853</ExternalId>
-    <Description>ЖК "Легенда Марусино". 3-комнатная квартира 72.6 м², этаж 1, секция 3, корпус 1.1. Срок сдачи: 4 кв. 2026.</Description>
-    <Status>available</Status>
-    <Url>https://legendamarusino.ru/flats/3-komnatnaya-kvartira-72.6m-k68</Url>
-    <Coordinates>
-      <Lat>55.693906</Lat>
-      <Lng>37.977366</Lng>
-    </Coordinates>
-    <FlatRoomsCount>3</FlatRoomsCount>
-    <TotalArea>72.6</TotalArea>
-    <LivingArea>47.6</LivingArea>
-    <KitchenArea>4.8</KitchenArea>
-    <FloorNumber>1</FloorNumber>
-    <CeilingHeight>3.57</CeilingHeight>
-    <HasBalcony>false</HasBalcony>
-    <FinishingType>fine</FinishingType>
-    <MortgagePayment>104177.06</MortgagePayment>
-    <JKSchema>
-      <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
-      <Name>ЖК "Легенда Марусино"</Name>
-      <House>
-        <Name>1.1</Name>
-        <Flat>
-          <FlatNumber>К68</FlatNumber>
-          <SectionNumber>3</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <Building>
-      <Name>1.1</Name>
-      <Deadline>4 кв. 2026</Deadline>
-    </Building>
-    <LayoutPhoto>
-      <FullUrl>https://legendamarusino.ru/media/catalog/flat/plan2d/7d407d11cd35452da6830c1d88ed084b.svg</FullUrl>
-      <PhotoType>realtyObjectLayoutPhoto</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://legendamarusino.ru/media/catalog/flat/plan2d/7d407d11cd35452da6830c1d88ed084b.svg</FullUrl>
-        <PhotoType>realtyObjectPhoto</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <BargainTerms>
-      <Price>19561000</Price>
-      <Currency>rur</Currency>
-      <OldPrice>19561000</OldPrice>
+      <OldPrice>19769200</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5936,7 +5987,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>106280.73</MortgagePayment>
+    <MortgagePayment>107876.32</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -5963,9 +6014,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>19956000</Price>
+      <Price>20255600</Price>
       <Currency>rur</Currency>
-      <OldPrice>19956000</OldPrice>
+      <OldPrice>20255600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -5987,7 +6038,7 @@
     <CeilingHeight>3.08</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>106424.52</MortgagePayment>
+    <MortgagePayment>108022.25</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -6014,60 +6065,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>19983000</Price>
+      <Price>20283000</Price>
       <Currency>rur</Currency>
-      <OldPrice>19983000</OldPrice>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <Category>newBuildingFlatSale</Category>
-    <ExternalId>e82aa0bf-29b3-424a-bd1d-65ba146c7483</ExternalId>
-    <Description>ЖК "Легенда Марусино". 3-комнатная квартира 77.8 м², этаж 3, секция 7, корпус 1.2. Срок сдачи: 4 кв. 2026.</Description>
-    <Status>available</Status>
-    <Url>https://legendamarusino.ru/flats/3-komnatnaya-kvartira-77.8m-k290</Url>
-    <Coordinates>
-      <Lat>55.693906</Lat>
-      <Lng>37.977366</Lng>
-    </Coordinates>
-    <FlatRoomsCount>3</FlatRoomsCount>
-    <TotalArea>77.8</TotalArea>
-    <LivingArea>44</LivingArea>
-    <KitchenArea>10.5</KitchenArea>
-    <FloorNumber>3</FloorNumber>
-    <CeilingHeight>2.82</CeilingHeight>
-    <HasBalcony>true</HasBalcony>
-    <FinishingType>fine</FinishingType>
-    <MortgagePayment>110397.54</MortgagePayment>
-    <JKSchema>
-      <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
-      <Name>ЖК "Легенда Марусино"</Name>
-      <House>
-        <Name>1.2</Name>
-        <Flat>
-          <FlatNumber>К290</FlatNumber>
-          <SectionNumber>7</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <Building>
-      <Name>1.2</Name>
-      <Deadline>4 кв. 2026</Deadline>
-    </Building>
-    <LayoutPhoto>
-      <FullUrl>https://legendamarusino.ru/media/catalog/flat/plan2d/f99bfa485b83455d849e926f71535327.png</FullUrl>
-      <PhotoType>realtyObjectLayoutPhoto</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://legendamarusino.ru/media/catalog/flat/plan2d/f99bfa485b83455d849e926f71535327.png</FullUrl>
-        <PhotoType>realtyObjectPhoto</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <BargainTerms>
-      <Price>20729000</Price>
-      <Currency>rur</Currency>
-      <OldPrice>20729000</OldPrice>
+      <OldPrice>20283000</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
@@ -6089,7 +6089,7 @@
     <CeilingHeight>2.82</CeilingHeight>
     <HasBalcony>true</HasBalcony>
     <FinishingType>fine</FinishingType>
-    <MortgagePayment>110541.33</MortgagePayment>
+    <MortgagePayment>112200.84</MortgagePayment>
     <JKSchema>
       <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
       <Name>ЖК "Легенда Марусино"</Name>
@@ -6116,60 +6116,9 @@
       </PhotoSchema>
     </Photos>
     <BargainTerms>
-      <Price>20756000</Price>
+      <Price>21067600</Price>
       <Currency>rur</Currency>
-      <OldPrice>20756000</OldPrice>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <Category>newBuildingFlatSale</Category>
-    <ExternalId>6a092f4c-6114-4e96-80fb-1871d86b9d7d</ExternalId>
-    <Description>ЖК "Легенда Марусино". 3-комнатная квартира 77.9 м², этаж 4, секция 7, корпус 1.2. Срок сдачи: 4 кв. 2026.</Description>
-    <Status>available</Status>
-    <Url>https://legendamarusino.ru/flats/3-komnatnaya-kvartira-77.9m-k296</Url>
-    <Coordinates>
-      <Lat>55.693906</Lat>
-      <Lng>37.977366</Lng>
-    </Coordinates>
-    <FlatRoomsCount>3</FlatRoomsCount>
-    <TotalArea>77.9</TotalArea>
-    <LivingArea>44</LivingArea>
-    <KitchenArea>10.5</KitchenArea>
-    <FloorNumber>4</FloorNumber>
-    <CeilingHeight>3.08</CeilingHeight>
-    <HasBalcony>true</HasBalcony>
-    <FinishingType>fine</FinishingType>
-    <MortgagePayment>110541.33</MortgagePayment>
-    <JKSchema>
-      <Id>a5f9b6b9-037d-4cd8-981c-cbd55e93a5c0</Id>
-      <Name>ЖК "Легенда Марусино"</Name>
-      <House>
-        <Name>1.2</Name>
-        <Flat>
-          <FlatNumber>К296</FlatNumber>
-          <SectionNumber>7</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <Building>
-      <Name>1.2</Name>
-      <Deadline>4 кв. 2026</Deadline>
-    </Building>
-    <LayoutPhoto>
-      <FullUrl>https://legendamarusino.ru/media/catalog/flat/plan2d/16d102e00e414adbb3a0d7eed4507c5d.png</FullUrl>
-      <PhotoType>realtyObjectLayoutPhoto</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://legendamarusino.ru/media/catalog/flat/plan2d/16d102e00e414adbb3a0d7eed4507c5d.png</FullUrl>
-        <PhotoType>realtyObjectPhoto</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <BargainTerms>
-      <Price>20756000</Price>
-      <Currency>rur</Currency>
-      <OldPrice>20756000</OldPrice>
+      <OldPrice>21067600</OldPrice>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
