@@ -1,63 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <offer internal-id="893d62d1-9a41-49ad-903e-96c6f7931de4">
-    <type>продажа</type>
-    <category>квартира</category>
-    <url>https://legendakorenevo.ru/flats/korpus-1-1-komnatnaya-kvartira-35.9m-k9</url>
-    <image>https://legendakorenevo.ru/catalog/plans/04c2/3ff1/04c23ff1305a5681a1b7e1d062786245.png</image>
-    <price>
-      <value>10492920</value>
-      <currency>RUR</currency>
-    </price>
-    <area>
-      <value>36</value>
-      <unit>кв. м</unit>
-    </area>
-    <living-space>
-      <value>14.2</value>
-      <unit>кв. м</unit>
-    </living-space>
-    <kitchen-space>
-      <value>12.9</value>
-      <unit>кв. м</unit>
-    </kitchen-space>
-    <rooms>1</rooms>
-    <floor>2</floor>
-    <ceiling-height>2.72</ceiling-height>
-    <description>ЖК "Легенда Коренево". 1-комнатная квартира 36 м², этаж 2, секция 1, корпус Корпус 1. Срок сдачи: 2 кв. 2026.</description>
-    <sales-agent>
-      <organization>ЖК "Легенда Коренево"</organization>
-    </sales-agent>
-  </offer>
-  <offer internal-id="a3f9d6cb-f6a7-4db2-8e3b-4987bb2b7ef1">
-    <type>продажа</type>
-    <category>квартира</category>
-    <url>https://legendakorenevo.ru/flats/korpus-1-2-komnatnaya-kvartira-53.6m-k10</url>
-    <image>https://legendakorenevo.ru/catalog/plans/446b/bc41/446bbc41a33f5f1e927b6569626049d9.png</image>
-    <price>
-      <value>15626700</value>
-      <currency>RUR</currency>
-    </price>
-    <area>
-      <value>53.7</value>
-      <unit>кв. м</unit>
-    </area>
-    <living-space>
-      <value>31.5</value>
-      <unit>кв. м</unit>
-    </living-space>
-    <kitchen-space>
-      <value>6</value>
-      <unit>кв. м</unit>
-    </kitchen-space>
-    <rooms>2</rooms>
-    <floor>2</floor>
-    <ceiling-height>2.72</ceiling-height>
-    <description>ЖК "Легенда Коренево". 2-комнатная квартира 53.7 м², этаж 2, секция 1, корпус Корпус 1. Срок сдачи: 2 кв. 2026.</description>
-    <sales-agent>
-      <organization>ЖК "Легенда Коренево"</organization>
-    </sales-agent>
-  </offer>
   <offer internal-id="15cc7949-d92a-4032-9c1f-7edf4ca79af4">
     <type>продажа</type>
     <category>квартира</category>
@@ -6989,6 +6931,35 @@
       <organization>ЖК "Легенда Коренево"</organization>
     </sales-agent>
   </offer>
+  <offer internal-id="893d62d1-9a41-49ad-903e-96c6f7931de4">
+    <type>продажа</type>
+    <category>квартира</category>
+    <url>https://legendakorenevo.ru/flats/korpus-1-1-komnatnaya-kvartira-35.9m-k9</url>
+    <image>https://legendakorenevo.ru/catalog/plans/04c2/3ff1/04c23ff1305a5681a1b7e1d062786245.png</image>
+    <price>
+      <value>10492920</value>
+      <currency>RUR</currency>
+    </price>
+    <area>
+      <value>36</value>
+      <unit>кв. м</unit>
+    </area>
+    <living-space>
+      <value>14.2</value>
+      <unit>кв. м</unit>
+    </living-space>
+    <kitchen-space>
+      <value>12.9</value>
+      <unit>кв. м</unit>
+    </kitchen-space>
+    <rooms>1</rooms>
+    <floor>2</floor>
+    <ceiling-height>2.72</ceiling-height>
+    <description>ЖК "Легенда Коренево". 1-комнатная квартира 36 м², этаж 2, секция 1, корпус Корпус 1. Срок сдачи: 2 кв. 2026.</description>
+    <sales-agent>
+      <organization>ЖК "Легенда Коренево"</organization>
+    </sales-agent>
+  </offer>
   <offer internal-id="c6bd61f1-7851-4c15-ae9c-20e600aecdc8">
     <type>продажа</type>
     <category>квартира</category>
@@ -7681,35 +7652,6 @@
     <floor>8</floor>
     <ceiling-height>2.72</ceiling-height>
     <description>ЖК "Легенда Коренево". 2-комнатная квартира 53.5 м², этаж 8, секция 1, корпус Корпус 2. Срок сдачи: 2 кв. 2026.</description>
-    <sales-agent>
-      <organization>ЖК "Легенда Коренево"</organization>
-    </sales-agent>
-  </offer>
-  <offer internal-id="db02e760-186c-4016-bc14-f1b684c404d8">
-    <type>продажа</type>
-    <category>квартира</category>
-    <url>https://legendakorenevo.ru/flats/korpus-3-2-komnatnaya-kvartira-56.3m-k178</url>
-    <image>https://legendakorenevo.ru/catalog/plans/7812/0c89/78120c899792587b88a28d2a0f7f413f.png</image>
-    <price>
-      <value>13592400</value>
-      <currency>RUR</currency>
-    </price>
-    <area>
-      <value>53.7</value>
-      <unit>кв. м</unit>
-    </area>
-    <living-space>
-      <value>31.6</value>
-      <unit>кв. м</unit>
-    </living-space>
-    <kitchen-space>
-      <value>6</value>
-      <unit>кв. м</unit>
-    </kitchen-space>
-    <rooms>2</rooms>
-    <floor>2</floor>
-    <ceiling-height>2.72</ceiling-height>
-    <description>ЖК "Легенда Коренево". 2-комнатная квартира 53.7 м², этаж 2, секция 3, корпус Корпус 3. Срок сдачи: 2 кв. 2026.</description>
     <sales-agent>
       <organization>ЖК "Легенда Коренево"</organization>
     </sales-agent>
@@ -8638,6 +8580,64 @@
     <floor>2</floor>
     <ceiling-height>2.72</ceiling-height>
     <description>ЖК "Легенда Коренево". 2-комнатная квартира 53.7 м², этаж 2, секция 1, корпус Корпус 4. Срок сдачи: 2 кв. 2026.</description>
+    <sales-agent>
+      <organization>ЖК "Легенда Коренево"</organization>
+    </sales-agent>
+  </offer>
+  <offer internal-id="a3f9d6cb-f6a7-4db2-8e3b-4987bb2b7ef1">
+    <type>продажа</type>
+    <category>квартира</category>
+    <url>https://legendakorenevo.ru/flats/korpus-1-2-komnatnaya-kvartira-53.6m-k10</url>
+    <image>https://legendakorenevo.ru/catalog/plans/446b/bc41/446bbc41a33f5f1e927b6569626049d9.png</image>
+    <price>
+      <value>15626700</value>
+      <currency>RUR</currency>
+    </price>
+    <area>
+      <value>53.7</value>
+      <unit>кв. м</unit>
+    </area>
+    <living-space>
+      <value>31.5</value>
+      <unit>кв. м</unit>
+    </living-space>
+    <kitchen-space>
+      <value>6</value>
+      <unit>кв. м</unit>
+    </kitchen-space>
+    <rooms>2</rooms>
+    <floor>2</floor>
+    <ceiling-height>2.72</ceiling-height>
+    <description>ЖК "Легенда Коренево". 2-комнатная квартира 53.7 м², этаж 2, секция 1, корпус Корпус 1. Срок сдачи: 2 кв. 2026.</description>
+    <sales-agent>
+      <organization>ЖК "Легенда Коренево"</organization>
+    </sales-agent>
+  </offer>
+  <offer internal-id="db02e760-186c-4016-bc14-f1b684c404d8">
+    <type>продажа</type>
+    <category>квартира</category>
+    <url>https://legendakorenevo.ru/flats/korpus-3-2-komnatnaya-kvartira-56.3m-k178</url>
+    <image>https://legendakorenevo.ru/catalog/plans/7812/0c89/78120c899792587b88a28d2a0f7f413f.png</image>
+    <price>
+      <value>15626700</value>
+      <currency>RUR</currency>
+    </price>
+    <area>
+      <value>53.7</value>
+      <unit>кв. м</unit>
+    </area>
+    <living-space>
+      <value>31.6</value>
+      <unit>кв. м</unit>
+    </living-space>
+    <kitchen-space>
+      <value>6</value>
+      <unit>кв. м</unit>
+    </kitchen-space>
+    <rooms>2</rooms>
+    <floor>2</floor>
+    <ceiling-height>2.72</ceiling-height>
+    <description>ЖК "Легенда Коренево". 2-комнатная квартира 53.7 м², этаж 2, секция 3, корпус Корпус 3. Срок сдачи: 2 кв. 2026.</description>
     <sales-agent>
       <organization>ЖК "Легенда Коренево"</organization>
     </sales-agent>
